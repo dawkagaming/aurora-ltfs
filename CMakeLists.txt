@@ -81,6 +81,7 @@ include_directories("${CMAKE_CURRENT_BINARY_DIR}")
 
 ###
 
+add_subdirectory(messages)
 add_subdirectory(src)
 
 if(ENABLE_TESTS)
