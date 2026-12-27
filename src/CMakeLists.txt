@@ -34,6 +34,8 @@ add_library(libaltfs SHARED
     libltfs/inc_journal.h
     libltfs/index_criteria.c
     libltfs/index_criteria.h
+    libltfs/index_cache.c
+    libltfs/index_cache.h
     libltfs/iosched.c
     libltfs/iosched.h
     libltfs/iosched_ops.h
