@@ -8,6 +8,11 @@ project(aurora-ltfs
     LANGUAGES C
 )
 
+add_compile_definitions(
+    PACKAGE_NAME="${CMAKE_PROJECT_NAME}"
+    PACKAGE_VERSION="${CMAKE_PROJECT_VERSION}"
+)
+
 option(ENABLE_TESTS "Build tests" OFF)
 option(INSTALL_EXAMPLES "Install examples" ON)
 option(INSTALL_DOCS "Install documentation files" ON)

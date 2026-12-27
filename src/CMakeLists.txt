@@ -1,6 +1,7 @@
 # Some global configs 
 # Add present directory to includes
 include_directories(${CMAKE_CURRENT_SOURCE_DIR})
+include_directories(tape_drivers)
 
 include(GNUInstallDirs)
 
