@@ -15,6 +15,7 @@ add_compile_definitions(
 link_libraries(
     PkgConfig::LIBFUSE
     PkgConfig::LIBXML2
+    PkgConfig::LIBICU
     PkgConfig::LIBUUID
 )
 
@@ -208,6 +209,8 @@ add_executable(altfs
     cmd/altfs/ltfs_fuse.c
     cmd/altfs/ltfs_fuse.h
 )
+
+target_link_libraries(altfs PRIVATE libaltfs)
 
 # altfs_ordered_copy - python file, no compilation needed
 

@@ -22,7 +22,7 @@ find_package(PkgConfig)
 
 pkg_check_modules(LIBFUSE REQUIRED IMPORTED_TARGET GLOBAL fuse)
 pkg_check_modules(LIBXML2 REQUIRED IMPORTED_TARGET GLOBAL libxml-2.0)
-# pkg_check_modules(LIBICUIO REQUIRED IMPORTED_TARGET GLOBAL icu-io) # Which ICU?
+pkg_check_modules(LIBICU REQUIRED IMPORTED_TARGET GLOBAL icu-uc icu-i18n)
 pkg_check_modules(LIBUUID REQUIRED IMPORTED_TARGET GLOBAL uuid)
 
 # Compatibility with autoconf
